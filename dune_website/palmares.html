@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Le palmarès — Tournoi de l'Adour</title>
+<meta name="description" content="Le palmarès complet du Tournoi de l'Adour depuis 1967 : tous les champions, année par année, avec recherche par nom et filtres par épreuve." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="progress"></div>
+<div class="roll" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a href="index.html" class="brand"><span class="b"></span> L'Adour <small>est. 1967</small></a>
+  <div class="nav-pill">
+    <a href="index.html">Accueil</a>
+    <a href="esprit.html">L'esprit</a>
+    <a href="semaine.html">La semaine</a>
+    <a href="palmares.html" class="active">Le palmarès</a>
+  </div>
+  <a href="semaine.html#inscription" class="nav-cta">S'inscrire →</a>
+  <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="menu">
+  <a href="index.html">Accueil <span class="n">01</span></a>
+  <a href="esprit.html">L'esprit <span class="n">02</span></a>
+  <a href="semaine.html">La semaine <span class="n">03</span></a>
+  <a href="palmares.html">Le palmarès <span class="n">04</span></a>
+  <a href="semaine.html#inscription">S'inscrire <span class="n">→</span></a>
+</div>
+
+<!-- ============================== PAGE HERO ============================== -->
+<header class="phero" id="main">
+  <div class="hairlines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="sun" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="kicker">1967 → 2025 · toutes les éditions</span>
+    <h1>Cinquante-huit étés de <em>balles de match.</em></h1>
+    <p class="lede">Chaque nom de ce tableau raconte un été : un service qui passe enfin, une volée inespérée, un cousin qui exulte. Cherchez le vôtre — ou celui de votre grand-père.</p>
+  </div>
+</header>
+
+<!-- ============================== RECORDS ============================== -->
+<section style="padding-top:30px;">
+  <div class="wrap">
+    <div class="shead rv">
+      <h2>Les légendes <em>du dimanche.</em></h2>
+      <span class="idx">Records — 01</span>
+    </div>
+    <div class="records">
+      <article class="card deep rv"><div class="k">Le pionnier</div><h3>Marc Frager</h3><p>Premier champion de l'histoire, vainqueur des éditions 1967 et 1968 — puis encore titré en simple en 1975. La première ligne du grand livre.</p><div class="ft" style="color:var(--or);">1967 · 1968 · 1975</div></article>
+      <article class="card rv d1"><div class="k">Le fidèle</div><h3>Hubert de Thoisy</h3><p>Quinze participations recensées, un titre en simple en 2010 et des doubles mixtes gagnés en famille : le recordman absolu d'assiduité.</p><div class="ft">15 participations</div></article>
+      <article class="card rv d2"><div class="k">Le club des trois titres</div><h3>Les serial-vainqueurs</h3><p>Philippe Rey, Clément Moutton, Maxime Rigaud, Gaspard Descudet et Georges Bachette-Peyrade ont chacun soulevé trois fois la coupe du simple.</p><div class="ft">3 titres chacun</div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TABLE ============================== -->
+<section class="tint">
+  <div class="wrap">
+    <div class="shead rv">
+      <h2>Année par année.</h2>
+      <span class="idx">Le grand livre — 02</span>
+    </div>
+    <div class="tools rv d1">
+      <label class="search">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M13.5,13.5 L18,18"/></svg>
+        <input type="search" placeholder="Chercher un nom, une famille, une année…" aria-label="Chercher dans le palmarès" />
+      </label>
+      <div class="chips" role="group" aria-label="Filtrer par épreuve">
+        <button class="on" data-cat="all">Tout</button>
+        <button data-cat="sh">Simple hommes</button>
+        <button data-cat="sd">Simple dames</button>
+        <button data-cat="dx">Double mixte</button>
+        <button data-cat="dm">Double messieurs</button>
+      </div>
+    </div>
+    <div class="twrap rv d2">
+      <table class="pal">
+        <thead>
+          <tr><th>Année</th><th>Familles hôtes</th><th>Simple hommes</th><th>Simple dames</th><th>Double mixte</th><th>Double messieurs</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="y">2025</td><td class="host">Carvès, Vivier, Moutton</td><td data-cat="sh">Jérémie Moutton</td><td data-cat="sd">Albane de Broca</td><td data-cat="dx">Armelle Delaporte / Matthieu de Vallois</td><td data-cat="dm">Alfred Rey / Philippe Rey</td></tr>
+          <tr><td class="y">2024</td><td class="host">Degrond, Guiraud, Quenet</td><td data-cat="sh">Georges Bachette-Peyrade</td><td data-cat="sd">Cécile Bruley</td><td data-cat="dx">Catherine de Thoisy / Adrien de Thoisy</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2023</td><td class="host">Mestelan, Rigaud, d'Avezac</td><td data-cat="sh">Clément Moutton</td><td data-cat="sd">Sybille Rey</td><td data-cat="dx">Philippe Rey / Hortense Rey</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2022</td><td class="host">de Blignières, Martin Laprade, Brosset</td><td data-cat="sh">Georges Bachette-Peyrade</td><td data-cat="sd">Inès d'Avezac</td><td data-cat="dx">Didier Rey / Sophie Descudet</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2021</td><td class="host">Redouin, Nancy, Pellerin</td><td data-cat="sh">Georges Bachette-Peyrade</td><td data-cat="sd">Marie Ballais</td><td data-cat="dx">Alfred Rey / Sybille Rey</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2020</td><td class="host">Vincent Béraud-Sudreau</td><td data-cat="sh">Maxime Rigaud</td><td data-cat="sd">Pia Bouffard</td><td data-cat="dx">Catherine de Thoisy / Hubert de Thoisy</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2019</td><td class="host">Bachette-Peyrade, Savary</td><td data-cat="sh">Gaspard Descudet</td><td data-cat="sd">Emilie Bachette-Peyrade</td><td data-cat="dx">Violette Rey / Didier Rey</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2018</td><td class="host">Rey, Descudet, Delamalle, Wallut</td><td data-cat="sh">Maxime Rigaud</td><td data-cat="sd">Inès d'Avezac</td><td data-cat="dx">Aurélie Vivier / Nicolas Vivier</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2017</td><td class="host">de Charentenay, Fagniez — 50<sup>e</sup> édition</td><td data-cat="sh">Gaspard Descudet</td><td data-cat="sd">Emilie Bachette-Peyrade</td><td data-cat="dx">Sophie Buysse / Vincent Fialon</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2016</td><td class="host">Fialon, Dupla, Bouts, Barbé</td><td data-cat="sh">Clément Moutton</td><td data-cat="sd">Justine Bachette-Peyrade</td><td data-cat="dx">Pia Bouffard / Guillaume Bouffard</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2015</td><td class="host">de Thoisy, Despax, Dallem</td><td data-cat="sh">Gaspard Descudet</td><td data-cat="sd">Catherine de Thoisy</td><td data-cat="dx">Catherine de Thoisy / Adrien de Thoisy</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2014</td><td class="host">Campagne, Barrois, Brook, Novello</td><td data-cat="sh">Maxime Rigaud</td><td data-cat="sd">Estelle de Mascureau</td><td data-cat="dx">Sybille Rey / Alfred Rey</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2013</td><td class="host">de Broca, Barennes, de Mascureau</td><td data-cat="sh">Paul Lacoin</td><td data-cat="sd">Sophie Descudet</td><td data-cat="dx">Catherine de Thoisy / Hubert de Thoisy</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2012</td><td class="host">Lacoin</td><td data-cat="sh">Clément Moutton</td><td data-cat="sd">Armelle Delaporte</td><td data-cat="dx">Sophie Buysse / Jacques Rigaud</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2011</td><td class="host">Redouin, Faracci, Forcade, Touvet, Nancy…</td><td data-cat="sh">Jeremy Moutton</td><td data-cat="sd">Caroline Nancy</td><td data-cat="dx">Thibaud Khouri / Olivia Campagne</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2010</td><td class="host">Dorlanne</td><td data-cat="sh">Hubert de Thoisy</td><td data-cat="sd">Catherine de Thoisy</td><td data-cat="dx">Thibaud Khouri / Estelle de Mascureau</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2009</td><td class="host">H. et M. d'Olce</td><td data-cat="sh">Christophe de Laforcade</td><td data-cat="sd">Véronique Rey</td><td data-cat="dx">Hubert de Thoisy / Catherine de Thoisy</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2008</td><td class="host">de Viviès</td><td data-cat="sh">Jeremy Moutton</td><td data-cat="sd">Florence Cusack</td><td data-cat="dx">Olivia Campagne / Philippe Campagne</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2007</td><td class="host">de Charentenay</td><td data-cat="sh">Alexis Rigaud</td><td data-cat="sd" class="none">—</td><td data-cat="dx">Sophie Buysse / Paul Rigaud</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2006</td><td class="host">X. Martin-Laprade</td><td data-cat="sh">Philippe Rey</td><td data-cat="sd">Sophie Descudet</td><td data-cat="dx">Olivia Campagne / Philippe Campagne</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2005</td><td class="host">d'Azambuja</td><td data-cat="sh">A. de Barbeyrac</td><td data-cat="sd" class="none">—</td><td data-cat="dx">Sophie Buysse / Hubert de Barbeyrac</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2004</td><td class="host">Fialon</td><td data-cat="sh">Charles Delamalle</td><td data-cat="sd">Véronique du Reau</td><td data-cat="dx">Christine de Barrillon / Hubert de Barbeyrac</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2002</td><td class="host">J.-M. Saint-Macary, J. d'Olce</td><td data-cat="sh">M. Rachet</td><td data-cat="sd">Estelle de Mascureau</td><td data-cat="dx">D. Richter / Hubert de Barbeyrac</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2001</td><td class="host">H. de Barbeyrac, Dubarry</td><td data-cat="sh">Guillaume de Laforcade</td><td data-cat="sd">Sophie Descudet</td><td data-cat="dx">H. René-Bazin / L. de Barbeyrac</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">2000</td><td class="host">Comité du tournoi</td><td data-cat="sh">M. Rachet</td><td data-cat="sd">Estelle de Mascureau</td><td data-cat="dx">Françoise Rougier / L. de Barbeyrac</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1999</td><td class="host">C. de Barillon, J.-L. Dupla</td><td data-cat="sh">Philippe Rey</td><td data-cat="sd" class="none">—</td><td data-cat="dx">M.-C. Despax / Antoine Hamy</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1998</td><td class="host">Delamalle, Richter</td><td data-cat="sh">Philippe Rey</td><td data-cat="sd" class="none">—</td><td data-cat="dx">C. C. / Jacques Rigaud</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1997</td><td class="host">A. &amp; J. Lacoin</td><td data-cat="sh">Christian de Laforcade</td><td data-cat="sd" class="none">—</td><td data-cat="dx">C. C. / Hubert de Barbeyrac</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1996</td><td class="host">Chenebaux, Gizard</td><td data-cat="sh">Louis Mauriac</td><td data-cat="sd" class="none">—</td><td data-cat="dx">Ch. Delamalle / M. de Varax</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1995</td><td class="host">X. Rey</td><td data-cat="sh">Hubert de Barbeyrac</td><td data-cat="sd" class="none">—</td><td data-cat="dx">Etienne Mauriac / Estelle de Mascureau</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1994</td><td class="host">B. d'Azambuja</td><td data-cat="sh">Hubert de Barbeyrac</td><td data-cat="sd" class="none">—</td><td data-cat="dx">Nicole Louvet / Ph. Louvet</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1993</td><td class="host">Ch. de Laforcade</td><td data-cat="sh">Louis Mauriac</td><td data-cat="sd" class="none">—</td><td data-cat="dx">Bertille de Barbeyrac / Hubert de Barbeyrac</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1992</td><td class="host">A. Hamy</td><td data-cat="sh">H. Despax</td><td data-cat="sd" class="none">—</td><td data-cat="dx">Bertille de Barbeyrac / Hubert de Barbeyrac</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1991</td><td class="host">Mauriac, J. de Mascureau</td><td data-cat="sh">P. Fialon</td><td data-cat="sd" class="none">—</td><td data-cat="dx">C. Rey / Gérard de Dompierre</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1990</td><td class="host">R. Fialon</td><td data-cat="sh">Antoine Hamy</td><td data-cat="sd">Sophie Rey</td><td data-cat="dx">Brigitte Rigaud / Philippe Rigaud</td><td data-cat="dm">P. Fialon / M. Fialon</td></tr>
+          <tr><td class="y">1989</td><td class="host">Daufresne, de Thoisy</td><td data-cat="sh">L. de Villeneuve</td><td data-cat="sd">Sophie Rey</td><td data-cat="dx">Brigitte Rigaud / Philippe Rigaud</td><td data-cat="dm">L. de Villeneuve / L. de Montaigut</td></tr>
+          <tr><td class="y">1988</td><td class="host">Luc, Croiseuil</td><td data-cat="sh">P. Fialon</td><td data-cat="sd">Nancy de Laforcade</td><td data-cat="dx">Nicole Louvet / Philippe Rigaud</td><td data-cat="dm">L. de Villeneuve / L. de Montaigut</td></tr>
+          <tr><td class="y">1987</td><td class="host">X. &amp; M. Martin-Laprade</td><td data-cat="sh">Didier Rey</td><td data-cat="sd">S. Larauza</td><td data-cat="dx">S. Larauza / L. Duchier de Jupille</td><td data-cat="dm">L. Duchier de Jupille / A. du Boucher</td></tr>
+          <tr><td class="y">1986</td><td class="host">Dorlanne, Larauza</td><td data-cat="sh">Didier Rey</td><td data-cat="sd">Véronique Huygues-Despointes</td><td data-cat="dx">S. Larauza / L. Duchier de Jupille</td><td data-cat="dm">P. Bacot / V. Bacot</td></tr>
+          <tr><td class="y">1985</td><td class="host">Haizet, Montousse du Lyon</td><td data-cat="sh">Sven Béraud-Sudreau</td><td data-cat="sd">S. Fagniez</td><td data-cat="dx">L. L. / M. Moutton</td><td data-cat="dm">Bernard Frager / E. Lafont</td></tr>
+          <tr><td class="y">1984</td><td class="host">Rigaud</td><td data-cat="sh">Philippe Rigaud</td><td data-cat="sd">Nicole Louvet</td><td data-cat="dx">Brigitte Rigaud / Philippe Rigaud</td><td data-cat="dm">E. Bourgery / B. Jousset</td></tr>
+          <tr><td class="y">1983</td><td class="host">Louvet</td><td data-cat="sh">Vincent Doat</td><td data-cat="sd">Véronique de Vallois</td><td data-cat="dx">Brigitte Rigaud / Philippe Rigaud</td><td data-cat="dm">B. B. / D. Jousset</td></tr>
+          <tr><td class="y">1982</td><td class="host">de Charentenay</td><td data-cat="sh">Sven Béraud-Sudreau</td><td data-cat="sd">Nancy de Laforcade</td><td data-cat="dx">Nicole Louvet / Ph. Louvet</td><td data-cat="dm">Olivier Dorlanne / J.-M. Saint-Macary</td></tr>
+          <tr><td class="y">1981</td><td class="host">Detanger</td><td data-cat="sh">E. d'Olce</td><td data-cat="sd">Bernard Traizet</td><td data-cat="dx">Nicole Louvet / Ph. Louvet</td><td data-cat="dm">E. d'Olce / Ch. Fagniez</td></tr>
+          <tr><td class="y">1980</td><td class="host">de Barbeyrac</td><td data-cat="sh">Bernard Malherbe</td><td data-cat="sd">B. Fagniez</td><td data-cat="dx">Chantal Strauss / B. de Saint Julien</td><td data-cat="dm">Vincent Doat / Sven Béraud-Sudreau</td></tr>
+          <tr><td class="y">1979</td><td class="host">J. d'Olce</td><td data-cat="sh">Antoine Hamy</td><td data-cat="sd">Nicole Louvet</td><td data-cat="dx">Ch. Delamalle / Etienne de Charentenay</td><td data-cat="dm">B. B. / C. Haizet</td></tr>
+          <tr><td class="y">1978</td><td class="host">J. Saint-Macary, J. Frager</td><td data-cat="sh">Bernard Frager</td><td data-cat="sd">V. Deyre</td><td data-cat="dx">B. Desalbres / F. de Barbeyrac</td><td data-cat="dm">F. de Barbeyrac / Bernard Malherbe</td></tr>
+          <tr><td class="y">1977</td><td class="host">Montard</td><td data-cat="sh">Jacques Rigaud</td><td data-cat="sd" class="none">—</td><td data-cat="dx">Ch. Delamalle / P. Lacoin</td><td data-cat="dm">Philippe Campagne / Christian Savary</td></tr>
+          <tr><td class="y">1976</td><td class="host">Sainte-Foy</td><td data-cat="sh">Jean Lacoin</td><td data-cat="sd" class="none">—</td><td data-cat="dx">Chantal Strauss / Jacques Rigaud</td><td data-cat="dm">Deux Allemands de passage</td></tr>
+          <tr><td class="y">1975</td><td class="host">Laforcade</td><td data-cat="sh">Marc Frager</td><td data-cat="sd" class="none">—</td><td data-cat="dx">A. Bacot / P. Lacoin</td><td data-cat="dm">Marc Frager / Marc Lambret</td></tr>
+          <tr><td class="y">1974</td><td class="host">Béraud-Sudreau</td><td data-cat="sh">Jacques Rigaud</td><td data-cat="sd" class="none">—</td><td data-cat="dx">S. Sweet / Pi. Rigaud</td><td data-cat="dm">Emmanuel des Moutis / Jacques Rigaud</td></tr>
+          <tr><td class="y">1973</td><td class="host">Lacoin</td><td data-cat="sh">Paul Rigaud</td><td data-cat="sd" class="none">—</td><td data-cat="dx">A. A. / B. Saint-Macary</td><td data-cat="dm">Paul Rigaud / Pi. Rigaud</td></tr>
+          <tr><td class="y">1972</td><td class="host">X. de Croiseuil, G. Savary</td><td data-cat="sh">Paul Rigaud</td><td data-cat="sd" class="none">—</td><td data-cat="dx">C. Saint-Macary / Marc Frager</td><td data-cat="dm">Paul Rigaud / Jacques Rigaud</td></tr>
+          <tr><td class="y">1971</td><td class="host">B. &amp; T. de Viviès</td><td data-cat="sh">F. de Barbeyrac</td><td data-cat="sd" class="none">—</td><td data-cat="dx">Evelyne Mauriac / Louis Mauriac</td><td data-cat="dm">Arnaud Lacoin / Jean Lacoin</td></tr>
+          <tr><td class="y">1970</td><td class="host">Rey</td><td data-cat="sh">Bernard Frager</td><td data-cat="sd" class="none">—</td><td data-cat="dx">S. de Charentenay / Marc Frager</td><td data-cat="dm">Arnaud Lacoin / M. Lacoin</td></tr>
+          <tr><td class="y">1969</td><td class="host">Jean Fagniez, Bernard d'Olce</td><td data-cat="sh">Jean Lacoin</td><td data-cat="sd" class="none">—</td><td data-cat="dx" class="none">—</td><td data-cat="dm">Xavier de Charentenay / Jean Frager</td></tr>
+          <tr><td class="y">1968</td><td class="host">R. Detroyat, M. Gizard</td><td data-cat="sh">Marc Frager</td><td data-cat="sd" class="none">—</td><td data-cat="dx" class="none">—</td><td data-cat="dm" class="none">—</td></tr>
+          <tr><td class="y">1967</td><td class="host">X. de Charentenay — la première</td><td data-cat="sh">Marc Frager</td><td data-cat="sd" class="none">—</td><td data-cat="dx" class="none">—</td><td data-cat="dm" class="none">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="count-note rv"></p>
+  </div>
+</section>
+
+<!-- ============================== CTA ARCHIVES ============================== -->
+<section style="text-align:center;">
+  <div class="wrap">
+    <span class="kicker rv" style="justify-content:center;">Aidez-nous à compléter</span>
+    <h2 class="rv d1" style="font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,5vw,4rem);line-height:1.05;letter-spacing:-.015em;max-width:22ch;margin:20px auto 0;">Il manque des noms — peut-être <em style="color:var(--ocean);">dans vos tiroirs.</em></h2>
+    <p class="rv d2" style="color:var(--ink-soft);max-width:52ch;margin:24px auto 0;">Certaines éditions restent incomplètes. Un vieux tableau, une coupe gravée, une photo de remise des prix : tout nous aide à combler les trous du grand livre.</p>
+    <div class="rv d3" style="margin-top:36px;">
+      <a href="mailto:tdebroc@gmail.com" class="btn">Contribuer aux archives <span class="a">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="tag">Un tournoi de tennis, <em>une histoire de famille.</em></div>
+      <div>
+        <h4>Naviguer</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="esprit.html">L'esprit</a></li>
+          <li><a href="semaine.html">La semaine</a></li>
+          <li><a href="palmares.html">Le palmarès</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Écrire</h4>
+        <ul>
+          <li><a href="mailto:tournoideladour@gmail.com">Contact général</a></li>
+          <li><a href="mailto:tournoideladour.tda@gmail.com">Photos &amp; remarques</a></li>
+          <li><a href="mailto:tdebroc@gmail.com">Archives</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Repères</h4>
+        <ul>
+          <li><a href="semaine.html">3 → 8 août 2026</a></li>
+          <li><a href="semaine.html">Saubusse, Landes</a></li>
+          <li><a href="semaine.html#inscription">Sur invitation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wordmark" aria-hidden="true">L'ADOUR</div>
+    <div class="f-bot">
+      <span>© 1967 – 2026 · Tournoi de l'Adour</span>
+      <span>Fait dans les Landes, entre deux balles de match.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

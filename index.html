@@ -134,6 +134,12 @@
     background:var(--sun);color:#3d2a00;font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
     padding:6px 12px;border-radius:0 0 10px 10px;z-index:2;
   }
+  .card.new::before{
+    content:"Nouveau · Fable 5";
+    position:absolute;top:-1px;right:22px;
+    background:var(--accent);color:#f4ecdd;font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+    padding:6px 12px;border-radius:0 0 10px 10px;z-index:2;
+  }
 
   /* footer */
   footer{padding:40px 0 60px;border-top:1px solid var(--line);}
@@ -166,12 +172,12 @@
 
 <section class="hero">
   <div class="wrap">
-    <div class="kicker r">Nouveau site — quatre pistes de design</div>
-    <h1 class="r d1">Quatre façons de raconter <em>le même</em> <span class="u">été.</span></h1>
-    <p class="lede r d2">Le futur site du Tournoi de l'Adour, exploré dans quatre directions : moderne épurée, familiale et joyeuse, chic minérale, ou landaise chaleureuse. Chaque piste est cliquable et navigable en entier. Laquelle vous ressemble ?</p>
+    <div class="kicker r">Nouveau site — cinq pistes de design</div>
+    <h1 class="r d1">Cinq façons de raconter <em>le même</em> <span class="u">été.</span></h1>
+    <p class="lede r d2">Le futur site du Tournoi de l'Adour, exploré dans cinq directions : moderne épurée, familiale et joyeuse, chic minérale, landaise chaleureuse — et une nouvelle piste éditoriale « Dune ». Chaque piste est cliquable et navigable en entier. Laquelle vous ressemble ?</p>
     <div class="meta r d3">
-      <div><b>4</b> directions</div>
-      <div><b>10+</b> pages statiques</div>
+      <div><b>5</b> directions</div>
+      <div><b>14+</b> pages statiques</div>
       <div><b>0</b> dépendance</div>
       <div>Hébergé sur <b>GitHub Pages</b></div>
     </div>
@@ -181,10 +187,35 @@
 <div class="wrap">
   <div class="section-head r">
     <h2>Comparez, cliquez, tranchez.</h2>
-    <span class="n">Les quatre pistes — 01</span>
+    <span class="n">Les cinq pistes — 01</span>
   </div>
 
   <div class="grid">
+
+    <!-- DUNE (nouvelle) -->
+    <article class="card new r">
+      <div class="head">
+        <h3>Dune — éditoriale</h3>
+        <span class="idx">05</span>
+      </div>
+      <div class="tags">
+        <span class="tag accent">élégant</span>
+        <span class="tag warm">fun</span>
+        <span class="tag sun">animations</span>
+        <span class="tag">4 pages</span>
+        <span class="tag">palmarès complet 1967→2025</span>
+      </div>
+      <a href="dune_website/index.html" class="frame" aria-label="Voir la version Dune">
+        <div class="chrome"><i></i><i></i><i></i><span>tournoideladour.fr — Dune</span></div>
+        <iframe src="dune_website/index.html" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
+      </a>
+      <p>Blanc chaud, vert pin, bleu océan &amp; or. Instrument Serif × Instrument Sans, transitions entre pages, balle qui roule au fil du scroll, mot tournant, nuit étoilée, accordéon du règlement — et le palmarès intégral avec moteur de recherche.</p>
+      <div class="cta">
+        <a href="dune_website/index.html" class="btn primary">Ouvrir la version <span class="a">→</span></a>
+        <a href="dune_website/esprit.html" class="btn ghost">L'esprit</a>
+        <a href="dune_website/palmares.html" class="btn ghost">Le palmarès</a>
+      </div>
+    </article>
 
     <!-- LANDES (recommandée) -->
     <article class="card reco r">
@@ -281,7 +312,7 @@
 <footer>
   <div class="wrap f-row">
     <div>© 1967 – 2026 · Tournoi de l'Adour — <a href="https://github.com/tdebroc/tournoideladour" target="_blank" rel="noopener">code sur GitHub</a></div>
-    <div>Fait avec le sourire dans les Landes.</div>
+    <div>Cinq pistes, un seul été. Fait avec le sourire dans les Landes.</div>
   </div>
 </footer>
 
