@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Palmarès · Tournoi de l'Adour</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="badge">TDA</span>
+    Tournoi de l'Adour
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="histoire.html">L'histoire</a></li>
+    <li><a href="palmares.html" class="active">Palmarès</a></li>
+    <li><a href="tableaux.html">Tableaux</a></li>
+    <li><a href="index.html#inscription" class="nav-cta">S'inscrire</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="pal-hero">
+  <div class="container">
+    <p class="eyebrow" style="justify-content:center;display:flex;">Un demi-siècle de vainqueurs</p>
+    <h1>Palmarès.</h1>
+    <p>Les noms qui reviennent, les surprises, les paires qui gagnent année après année. Filtrez par tableau pour voir les dynasties se dessiner.</p>
+
+    <div class="pal-filters">
+      <button class="pal-chip active" data-cat="all">Toutes catégories</button>
+      <button class="pal-chip" data-cat="sh">Simple hommes</button>
+      <button class="pal-chip" data-cat="sd">Simple dames</button>
+      <button class="pal-chip" data-cat="dm">Double mixte</button>
+      <button class="pal-chip" data-cat="dh">Doubles messieurs</button>
+    </div>
+  </div>
+</header>
+
+<!-- PODIUM -->
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-header center" style="justify-content:center;">
+      <div>
+        <p class="eyebrow" style="justify-content:center;display:flex;">Les plus titrés</p>
+        <h2 class="center">Les joueurs qui reviennent.</h2>
+      </div>
+    </div>
+
+    <div class="podium reveal">
+      <div class="podium-slot second">
+        <div class="podium-rank">2</div>
+        <div class="podium-name">Clément Moutton</div>
+        <div class="podium-titles">2 titres en SH</div>
+      </div>
+      <div class="podium-slot first">
+        <div class="podium-rank">1</div>
+        <div class="podium-name">Georges Bachette-Peyrade</div>
+        <div class="podium-titles">3 titres en simple</div>
+      </div>
+      <div class="podium-slot third">
+        <div class="podium-rank">3</div>
+        <div class="podium-name">Alfred & Philippe Rey</div>
+        <div class="podium-titles">Paire titrée en DH</div>
+      </div>
+    </div>
+
+    <p class="center" style="margin-top:40px;font-size:0.9rem;color:var(--ink-soft);">
+      Statistiques basées sur les données disponibles depuis 2011. Les palmarès antérieurs ne recensent que les vainqueurs des finales.
+    </p>
+  </div>
+</section>
+
+<!-- TABLE -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <div>
+        <p class="eyebrow">Tableau récapitulatif</p>
+        <h2>Année par année.</h2>
+      </div>
+    </div>
+
+    <table class="pal-table">
+      <thead>
+        <tr>
+          <th>Édition</th>
+          <th>Simple hommes</th>
+          <th>Simple dames</th>
+          <th>Double mixte</th>
+          <th>Doubles messieurs</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <div class="pal-year">2025</div>
+            <div class="pal-host">Carvès · Vivier · Moutton</div>
+          </td>
+          <td class="filterable" data-cat="sh" data-label="Simple hommes"><span class="champion">Jérémie Moutton</span></td>
+          <td class="filterable" data-cat="sd" data-label="Simple dames"><span class="champion">Albane de Broca</span></td>
+          <td class="filterable" data-cat="dm" data-label="Double mixte"><span class="champion">Armelle Delaporte<small>Matthieu de Vallois</small></span></td>
+          <td class="filterable" data-cat="dh" data-label="Doubles messieurs"><span class="champion">Alfred Rey<small>Philippe Rey</small></span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="pal-year">2024</div>
+            <div class="pal-host">Degrond · Guiraud · Quenet</div>
+          </td>
+          <td class="filterable" data-cat="sh" data-label="Simple hommes"><span class="champion">Georges Bachette-Peyrade</span></td>
+          <td class="filterable" data-cat="sd" data-label="Simple dames"><span class="champion">Cécile Bruley</span></td>
+          <td class="filterable" data-cat="dm" data-label="Double mixte"><span class="champion">Catherine de Thoisy<small>Adrien de Thoisy</small></span></td>
+          <td class="filterable" data-cat="dh" data-label="Doubles messieurs"><span style="color:var(--ink-soft);font-style:italic;">—</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="pal-year">2023</div>
+            <div class="pal-host">Mestelan · Rigaud · d'Avezac</div>
+          </td>
+          <td class="filterable" data-cat="sh" data-label="Simple hommes"><span class="champion">Clément Moutton</span></td>
+          <td class="filterable" data-cat="sd" data-label="Simple dames"><span class="champion">Sybille Rey</span></td>
+          <td class="filterable" data-cat="dm" data-label="Double mixte"><span class="champion">Philippe Rey<small>Hortense Rey</small></span></td>
+          <td class="filterable" data-cat="dh" data-label="Doubles messieurs"><span style="color:var(--ink-soft);font-style:italic;">—</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="pal-year">2022</div>
+            <div class="pal-host">de Blignières · Martin Laprade · Brosset</div>
+          </td>
+          <td class="filterable" data-cat="sh" data-label="Simple hommes"><span class="champion">Georges Bachette-Peyrade</span></td>
+          <td class="filterable" data-cat="sd" data-label="Simple dames"><span class="champion">Inès d'Avezac</span></td>
+          <td class="filterable" data-cat="dm" data-label="Double mixte"><span class="champion">Didier Rey<small>Sophie Descudet</small></span></td>
+          <td class="filterable" data-cat="dh" data-label="Doubles messieurs"><span style="color:var(--ink-soft);font-style:italic;">—</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="pal-year">2021</div>
+            <div class="pal-host">Redouin · Nancy · Pellerin</div>
+          </td>
+          <td class="filterable" data-cat="sh" data-label="Simple hommes"><span class="champion">Georges Bachette-Peyrade</span></td>
+          <td class="filterable" data-cat="sd" data-label="Simple dames"><span class="champion">Marie Ballais</span></td>
+          <td class="filterable" data-cat="dm" data-label="Double mixte"><span class="champion">Alfred Rey<small>Sybille Rey</small></span></td>
+          <td class="filterable" data-cat="dh" data-label="Doubles messieurs"><span style="color:var(--ink-soft);font-style:italic;">—</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="pal-year">2020</div>
+            <div class="pal-host">Vincent Béraud-Sudreau</div>
+          </td>
+          <td class="filterable" data-cat="sh" data-label="Simple hommes"><span class="champion">Maxime Rigaud</span></td>
+          <td class="filterable" data-cat="sd" data-label="Simple dames"><span class="champion">Pia Bouffard</span></td>
+          <td class="filterable" data-cat="dm" data-label="Double mixte"><span class="champion">Catherine de Thoisy<small>Hubert de Thoisy</small></span></td>
+          <td class="filterable" data-cat="dh" data-label="Doubles messieurs"><span style="color:var(--ink-soft);font-style:italic;">—</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="pal-year">2019</div>
+            <div class="pal-host">Savary · Bachette-Peyrade</div>
+          </td>
+          <td class="filterable" data-cat="sh" data-label="Simple hommes"><span class="champion">Voir tableau détaillé</span></td>
+          <td class="filterable" data-cat="sd" data-label="Simple dames"><span class="champion">—</span></td>
+          <td class="filterable" data-cat="dm" data-label="Double mixte"><span class="champion">—</span></td>
+          <td class="filterable" data-cat="dh" data-label="Doubles messieurs"><span class="champion">—</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="pal-year">2018</div>
+            <div class="pal-host">51<sup>e</sup> · Rey · Descudet · Delamalle · Wallut</div>
+          </td>
+          <td class="filterable" data-cat="sh" data-label="Simple hommes"><span class="champion">Voir tableau détaillé</span></td>
+          <td class="filterable" data-cat="sd" data-label="Simple dames"><span class="champion">—</span></td>
+          <td class="filterable" data-cat="dm" data-label="Double mixte"><span class="champion">—</span></td>
+          <td class="filterable" data-cat="dh" data-label="Doubles messieurs"><span class="champion">—</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="pal-year">2017</div>
+            <div class="pal-host">50<sup>e</sup> · de Charentenay · Fagniez</div>
+          </td>
+          <td class="filterable" data-cat="sh" data-label="Simple hommes"><span class="champion">Voir tableau détaillé</span></td>
+          <td class="filterable" data-cat="sd" data-label="Simple dames"><span class="champion">—</span></td>
+          <td class="filterable" data-cat="dm" data-label="Double mixte"><span class="champion">—</span></td>
+          <td class="filterable" data-cat="dh" data-label="Doubles messieurs"><span class="champion">—</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="pal-year">1967</div>
+            <div class="pal-host">L'édition fondatrice</div>
+          </td>
+          <td class="filterable" data-cat="sh" data-label="Simple hommes"><span class="champion" style="font-style:italic;">Le colonel Viart, doyen</span></td>
+          <td class="filterable" data-cat="sd" data-label="Simple dames"><span style="color:var(--ink-soft);font-style:italic;">Archives incomplètes</span></td>
+          <td class="filterable" data-cat="dm" data-label="Double mixte"><span style="color:var(--ink-soft);font-style:italic;">—</span></td>
+          <td class="filterable" data-cat="dh" data-label="Doubles messieurs"><span style="color:var(--ink-soft);font-style:italic;">—</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="center mt-60">
+      <p style="color:var(--ink-soft);max-width:60ch;margin:0 auto 24px;">
+        Vous détenez un vieux tableau, une coupe photographiée, un carnet de scores oublié ?
+        Envoyez-nous vos archives pour compléter le palmarès historique.
+      </p>
+      <a href="mailto:tdebroc@gmail.com" class="btn btn-ghost">Contribuer aux archives <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-tag">Un tournoi de tennis, une histoire de famille.</p>
+        <p style="color:rgba(246,239,227,0.65);">Depuis 1967, dans les Landes, au bord de l'Adour.</p>
+      </div>
+      <div>
+        <h3 style="font-size:0.9rem;letter-spacing:0.2em;text-transform:uppercase;">Naviguer</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="histoire.html">L'histoire</a></li>
+          <li><a href="palmares.html">Palmarès</a></li>
+          <li><a href="tableaux.html">Tableaux</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:0.9rem;letter-spacing:0.2em;text-transform:uppercase;">Contact</h3>
+        <ul>
+          <li><a href="mailto:tournoideladour.tda@gmail.com">Photos & remarques</a></li>
+          <li><a href="mailto:tournoideladour@gmail.com">Contact général</a></li>
+          <li><a href="mailto:tdebroc@gmail.com">Archives historiques</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:0.9rem;letter-spacing:0.2em;text-transform:uppercase;">Suivre</h3>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Newsletter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 1967 – 2026 · Tournoi de l'Adour</div>
+      <div><a href="#">Mentions légales</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

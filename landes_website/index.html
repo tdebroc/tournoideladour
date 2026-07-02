@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tournoi de l'Adour — Le tennis en famille, entre océan & pinède</title>
+<meta name="description" content="Depuis 1967, une semaine de tennis en famille au bord de l'Adour, entre l'océan et la pinède landaise. 59e édition, du 3 au 8 août 2026." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<div class="curtain"><div class="c-ball"></div></div>
+<div class="progress"></div>
+
+<nav class="nav">
+  <a href="index.html" class="brand"><span class="dot"></span> Tournoi de l'Adour <small>est. 1967</small></a>
+  <div class="nav-links">
+    <a href="index.html" class="active">Accueil</a>
+    <a href="legende.html">La légende</a>
+    <a href="semaine.html">La semaine</a>
+    <a href="palmares.html">Le palmarès</a>
+    <a href="semaine.html#inscription" class="nav-book">S'inscrire</a>
+  </div>
+  <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="menu-overlay">
+  <a href="index.html">Accueil <span class="n">01</span></a>
+  <a href="legende.html">La légende <span class="n">02</span></a>
+  <a href="semaine.html">La semaine <span class="n">03</span></a>
+  <a href="palmares.html">Le palmarès <span class="n">04</span></a>
+  <a href="semaine.html#inscription">S'inscrire <span class="n">→</span></a>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-blob a parallax" data-speed="18"></div>
+  <div class="hero-blob b parallax" data-speed="26"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="label" style="opacity:0;animation:fade .8s var(--ease) .6s forwards;">59<sup>e</sup> édition · entre océan &amp; pinède</span>
+      <h1>
+        <span class="word" style="animation-delay:.1s">Le</span>
+        <span class="word" style="animation-delay:.2s">plus</span>
+        <span class="word" style="animation-delay:.3s">bel</span>
+        <em class="word" style="animation-delay:.4s">été</em><br>
+        <span class="word" style="animation-delay:.5s">se</span>
+        <span class="word" style="animation-delay:.6s">joue</span>
+        <span class="word" style="animation-delay:.7s">en</span>
+        <span class="word" style="animation-delay:.8s">famille.</span>
+      </h1>
+      <p class="lede">Depuis 1967, une semaine de tennis, de dîners partagés et d'amitiés qui se transmettent — au bord de l'Adour, dans les Landes, toutes générations sur le court.</p>
+      <div class="hero-meta">
+        <div class="ed">59<sup>e</sup></div>
+        <div class="dl">
+          <div class="d">3 → 8 août 2026</div>
+          <div class="p">Batteste · Sorey · Montauzet</div>
+        </div>
+      </div>
+      <div class="hero-ctas">
+        <a href="semaine.html" class="btn btn-dark">Découvrir la semaine <span class="a">→</span></a>
+        <a href="semaine.html#inscription" class="btn btn-line">S'inscrire</a>
+      </div>
+    </div>
+
+    <div class="hero-art parallax" data-speed="10">
+      <svg viewBox="0 0 500 520" aria-hidden="true">
+        <!-- sun -->
+        <circle cx="400" cy="90" r="46" fill="var(--sun)" opacity=".85"/>
+        <!-- pines (Landes) -->
+        <g fill="none" stroke="var(--teal)" stroke-width="1.6">
+          <path d="M60,470 l0,-30 M60,440 l-16,20 h32 z M60,415 l-13,20 h26 z M60,392 l-10,18 h20 z"/>
+          <path d="M100,470 l0,-24 M100,446 l-13,16 h26 z M100,425 l-10,16 h20 z"/>
+        </g>
+        <!-- court -->
+        <rect x="150" y="150" width="250" height="300" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+        <rect x="182" y="150" width="186" height="300" fill="none" stroke="var(--line)" stroke-width="1.4"/>
+        <line x1="150" y1="300" x2="400" y2="300" stroke="var(--line)" stroke-width="1.4"/>
+        <line x1="182" y1="228" x2="368" y2="228" stroke="var(--line)"/>
+        <line x1="182" y1="372" x2="368" y2="372" stroke="var(--line)"/>
+        <line x1="275" y1="228" x2="275" y2="372" stroke="var(--line)"/>
+        <!-- waves (ocean) -->
+        <g stroke="var(--coral)" stroke-width="1.4" fill="none" opacity=".7">
+          <path d="M150,495 q12,-10 24,0 t24,0 t24,0 t24,0"/>
+          <path d="M250,505 q12,-10 24,0 t24,0 t24,0 t24,0"/>
+        </g>
+        <!-- trajectory + ball -->
+        <path class="traj" d="M70,470 C160,120 340,120 440,300"/>
+        <g class="ball-move" style="offset-path:path('M70,470 C160,120 340,120 440,300')">
+          <circle r="10" fill="var(--sun)"/>
+          <path d="M-10,0 A10,10 0 0,1 10,0" fill="none" stroke="var(--paper)" stroke-width="1.4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-track">
+    <span>Depuis 1967</span><span class="s">✦</span><span>Toutes générations sur le court</span><span class="s">✦</span><span>Adishatz &amp; bienvenue</span><span class="s">✦</span><span>Pique-nique à Montauzet</span><span class="s">✦</span>
+    <span>Depuis 1967</span><span class="s">✦</span><span>Toutes générations sur le court</span><span class="s">✦</span><span>Adishatz &amp; bienvenue</span><span class="s">✦</span><span>Pique-nique à Montauzet</span><span class="s">✦</span>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<section class="dark manifesto">
+  <div class="wrap">
+    <span class="label on-dark reveal">L'esprit</span>
+    <blockquote class="reveal d1">Un tournoi amical, un dîner convivial, une <em>fête joyeuse</em> — de l'énergie, de la simplicité, dans une ambiance de valeurs familiales et d'amitié.</blockquote>
+    <div class="cite reveal d2">— La devise du Tournoi, écrite en 1967, jamais démentie</div>
+  </div>
+</section>
+
+<!-- SEMAINE PREVIEW -->
+<section>
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Six jours, un art de vivre.</h2>
+      <span class="idx">La semaine — 01</span>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="kicker">Lundi</div>
+        <h3>Petit déjeuner de lancement</h3>
+        <p>Café et retrouvailles chez les Dupla dès 9h. La balle est lancée à 11h.</p>
+        <div class="foot">Batteste, Saubusse</div>
+      </article>
+      <article class="card reveal d1">
+        <div class="kicker">Samedi matin</div>
+        <h3>Les grandes finales</h3>
+        <p>Le sommet de la semaine, disputé sous les pins avant que la lumière ne baisse.</p>
+        <div class="foot">Sorey, chez les Redouin</div>
+      </article>
+      <article class="card reveal d2">
+        <div class="kicker">Samedi soir</div>
+        <h3>Remise des prix &amp; pique-nique</h3>
+        <p>Coupes, mot du doyen, dîner partagé et chansons jusqu'au bout de la nuit.</p>
+        <div class="foot">Montauzet</div>
+      </article>
+    </div>
+    <div class="reveal" style="margin-top:40px;">
+      <a href="semaine.html" class="btn btn-line">Voir le programme complet <span class="a">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FIGURES -->
+<section class="strip" style="padding:0;border:none;background:transparent;">
+  <div class="wrap" style="padding-top:0;padding-bottom:0;">
+    <div class="fig-grid reveal">
+      <div class="fig"><span class="n" data-n="59">0<span class="s">e</span></span><div class="t">édition en 2026</div></div>
+      <div class="fig"><span class="n" data-n="300">0<span class="s">+</span></span><div class="t">joueurs chaque été</div></div>
+      <div class="fig"><span class="n" data-n="40">0<span class="s">+</span></span><div class="t">familles réunies</div></div>
+      <div class="fig"><span class="n" data-n="4">0</span><div class="t">tableaux de tournoi</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- L'ART DE VIVRE LANDAIS -->
+<section>
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Entre l'océan et la pinède.</h2>
+      <span class="idx">Les Landes — 02</span>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="kicker">Le décor</div>
+        <h3>La forêt de pins</h3>
+        <p>Les courts s'installent à l'ombre des pins maritimes, entre deux rangées de fougères et le parfum de la résine chaude.</p>
+        <div class="foot">Sud-Ouest, terre de rugby &amp; de tennis</div>
+      </article>
+      <article class="card reveal d1">
+        <div class="kicker">La côte</div>
+        <h3>L'océan à deux pas</h3>
+        <p>Le matin la raquette, l'après-midi les vagues. La semaine du TDA, c'est aussi l'esprit surf et sable chaud.</p>
+        <div class="foot">Plages landaises</div>
+      </article>
+      <article class="card reveal d2">
+        <div class="kicker">La table</div>
+        <h3>Le pique-nique gascon</h3>
+        <p>Chacun apporte, tout le monde partage. Tourtière, sourires et chansons : ici, la convivialité est un sport.</p>
+        <div class="foot">Adishatz !</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CHAMPIONS TEASER -->
+<section class="dark">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Les vainqueurs de 2025.</h2>
+      <span class="idx" style="color:var(--sun);">Le palmarès — 03</span>
+    </div>
+    <div class="champ-list" style="border-color:rgba(244,236,221,.2);">
+      <div class="champ-row reveal" style="border-color:rgba(244,236,221,.16);"><div class="cat" style="color:rgba(244,236,221,.6);">Simple hommes</div><div class="yr" style="color:var(--sun);">2025</div><div class="who" style="color:var(--sand);">Jérémie Moutton</div></div>
+      <div class="champ-row reveal d1" style="border-color:rgba(244,236,221,.16);"><div class="cat" style="color:rgba(244,236,221,.6);">Simple dames</div><div class="yr" style="color:var(--sun);">2025</div><div class="who" style="color:var(--sand);">Albane de Broca</div></div>
+      <div class="champ-row reveal d2" style="border-color:rgba(244,236,221,.16);"><div class="cat" style="color:rgba(244,236,221,.6);">Double mixte</div><div class="yr" style="color:var(--sun);">2025</div><div class="who" style="color:var(--sand);">A. Delaporte &amp; M. de Vallois</div></div>
+      <div class="champ-row reveal d3" style="border-color:rgba(244,236,221,.16);"><div class="cat" style="color:rgba(244,236,221,.6);">Doubles messieurs</div><div class="yr" style="color:var(--sun);">2025</div><div class="who" style="color:var(--sand);">Alfred &amp; Philippe Rey</div></div>
+    </div>
+    <div class="reveal" style="margin-top:40px;">
+      <a href="palmares.html" class="btn btn-sun">Feuilleter le palmarès <span class="a">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- INSCRIPTION CTA -->
+<section>
+  <div class="wrap" style="text-align:center;">
+    <span class="label center reveal">Nous rejoindre</span>
+    <h2 class="reveal d1" style="font-size:clamp(2.2rem,5.5vw,4rem);max-width:18ch;margin:14px auto 20px;">Une place vous attend sur le court.</h2>
+    <p class="reveal d2" style="max-width:52ch;margin:0 auto 34px;">L'accès se fait sur invitation, à partir de la liste des familles. Les inscriptions s'ouvrent chaque année en juin — un email suffit.</p>
+    <a href="semaine.html#inscription" class="btn btn-coral reveal d2">S'inscrire à la 59<sup>e</sup> édition <span class="a">→</span></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <div class="f-tag">Un tournoi de tennis, une histoire de famille.</div>
+        <p style="color:rgba(244,236,221,.6);max-width:34ch;margin-top:14px;">Au bord de l'Adour, entre océan et pinède, chaque premier week-end d'août depuis 1967.</p>
+      </div>
+      <div><h4>Naviguer</h4><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="legende.html">La légende</a></li>
+        <li><a href="semaine.html">La semaine</a></li>
+        <li><a href="palmares.html">Le palmarès</a></li>
+      </ul></div>
+      <div><h4>Écrire</h4><ul>
+        <li><a href="mailto:tournoideladour.tda@gmail.com">Photos &amp; remarques</a></li>
+        <li><a href="mailto:tournoideladour@gmail.com">Contact général</a></li>
+        <li><a href="mailto:tdebroc@gmail.com">Archives</a></li>
+      </ul></div>
+      <div><h4>Suivre</h4><ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Newsletter</a></li>
+      </ul></div>
+    </div>
+    <div class="f-bot">
+      <span>© 1967 – 2026 · Tournoi de l'Adour</span>
+      <span>Fait dans les Landes, avec le sourire.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

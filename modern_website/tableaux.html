@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tableaux & résultats · Tournoi de l'Adour</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="badge">TDA</span>
+    Tournoi de l'Adour
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="histoire.html">L'histoire</a></li>
+    <li><a href="palmares.html">Palmarès</a></li>
+    <li><a href="tableaux.html" class="active">Tableaux</a></li>
+    <li><a href="index.html#inscription" class="nav-cta">S'inscrire</a></li>
+  </ul>
+</nav>
+
+<!-- LIVE TICKER -->
+<div class="ticker" style="margin-top:80px;">
+  <div class="ticker-inner">
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>SAM 20:24</strong> Delaporte / de Vallois 6-4 6-2 A. Vivier / N. Vivier</span>
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>SAM 18:39</strong> J. Moutton 4-6 6-4 6-4 G. Bachette-Peyrade</span>
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>SAM 14:15</strong> A. Rey / P. Rey 7-6 6-2 d'Avezac / Bouffard</span>
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>SAM 12:21</strong> A. de Broca 6-4 3-6 6-3 V. Rey</span>
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>VEN 21:11</strong> A. Vivier / N. Vivier 6-0 6-4 Descudet / Faracci</span>
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>VEN 21:11</strong> J. Moutton 6-3 4-6 7-5 G. Descudet</span>
+    <!-- duplicated for seamless loop -->
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>SAM 20:24</strong> Delaporte / de Vallois 6-4 6-2 A. Vivier / N. Vivier</span>
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>SAM 18:39</strong> J. Moutton 4-6 6-4 6-4 G. Bachette-Peyrade</span>
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>SAM 14:15</strong> A. Rey / P. Rey 7-6 6-2 d'Avezac / Bouffard</span>
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>SAM 12:21</strong> A. de Broca 6-4 3-6 6-3 V. Rey</span>
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>VEN 21:11</strong> A. Vivier / N. Vivier 6-0 6-4 Descudet / Faracci</span>
+    <span class="ticker-item"><span class="ticker-dot"></span><strong>VEN 21:11</strong> J. Moutton 6-3 4-6 7-5 G. Descudet</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="pal-hero" style="padding-top:100px;">
+  <div class="container">
+    <p class="eyebrow" style="justify-content:center;display:flex;">Édition 2025 · terminée</p>
+    <h1>Tableaux & résultats.</h1>
+    <p>Les brackets, les scores, les surprises. Prochaine mise à jour lundi 3 août 2026 à 11h.</p>
+  </div>
+</header>
+
+<!-- BRACKET -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <div>
+        <p class="eyebrow">Simple hommes 2025</p>
+        <h2>Le tableau final.</h2>
+      </div>
+    </div>
+
+    <div class="tab-switch">
+      <button class="active" data-tab="sh">Simple H</button>
+      <button data-tab="sd">Simple D</button>
+      <button data-tab="dm">Double mixte</button>
+      <button data-tab="dh">Doubles M</button>
+    </div>
+
+    <!-- SH panel -->
+    <div class="bracket-wrap" data-panel="sh">
+      <div class="bracket">
+        <!-- Quarts -->
+        <div class="bracket-round">
+          <div class="bracket-round-title">Quarts</div>
+          <div class="match">
+            <div class="player winner"><span class="name">J. Moutton</span><span class="score">6-1 7-6</span></div>
+            <div class="player"><span class="name">C. Descudet</span><span class="score">1-6 6-7</span></div>
+          </div>
+          <div class="match">
+            <div class="player winner"><span class="name">C. Moutton</span><span class="score">6-4 5-7 6-4</span></div>
+            <div class="player"><span class="name">J. Masset Lacoin</span><span class="score">4-6 7-5 4-6</span></div>
+          </div>
+          <div class="match">
+            <div class="player winner"><span class="name">G. Bachette-Peyrade</span><span class="score">6-1 6-3</span></div>
+            <div class="player"><span class="name">M. Campagne</span><span class="score">1-6 3-6</span></div>
+          </div>
+          <div class="match">
+            <div class="player winner"><span class="name">G. Descudet</span><span class="score">6-2 6-3</span></div>
+            <div class="player"><span class="name">E. Despax</span><span class="score">2-6 3-6</span></div>
+          </div>
+        </div>
+
+        <!-- Demis -->
+        <div class="bracket-round">
+          <div class="bracket-round-title">Demi-finales</div>
+          <div class="match">
+            <div class="player winner"><span class="name">J. Moutton</span><span class="score">6-1 7-6</span></div>
+            <div class="player"><span class="name">C. Moutton</span><span class="score">1-6 6-7</span></div>
+          </div>
+          <div class="match">
+            <div class="player winner"><span class="name">G. Bachette-Peyrade</span><span class="score">6-4 6-2</span></div>
+            <div class="player"><span class="name">G. Descudet</span><span class="score">4-6 2-6</span></div>
+          </div>
+        </div>
+
+        <!-- Finale -->
+        <div class="bracket-round">
+          <div class="bracket-round-title">Finale — Sorey · 8 août</div>
+          <div class="match final">
+            <div class="player winner"><span class="name">Jérémie Moutton</span><span class="score">4-6 6-4 6-4</span></div>
+            <div class="player"><span class="name">Georges Bachette-Peyrade</span><span class="score">6-4 4-6 4-6</span></div>
+          </div>
+        </div>
+
+        <!-- Trophée -->
+        <div class="bracket-round">
+          <div class="bracket-round-title">Vainqueur</div>
+          <div class="match" style="background:var(--gold);border-color:var(--gold);text-align:center;padding:24px;">
+            <div style="font-family:var(--serif);font-size:2rem;">🏆</div>
+            <div style="font-family:var(--serif);font-size:1.3rem;margin-top:8px;">Jérémie Moutton</div>
+            <div style="font-size:0.85rem;color:var(--ink-soft);margin-top:6px;">Simple hommes 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SD panel -->
+    <div class="bracket-wrap" data-panel="sd" hidden>
+      <div class="bracket">
+        <div class="bracket-round">
+          <div class="bracket-round-title">Demi-finales</div>
+          <div class="match">
+            <div class="player winner"><span class="name">A. de Broca</span><span class="score">6-1 6-0</span></div>
+            <div class="player"><span class="name">E. Degrond</span><span class="score">1-6 0-6</span></div>
+          </div>
+          <div class="match">
+            <div class="player winner"><span class="name">V. Rey</span><span class="score">4-6 6-4 6-2</span></div>
+            <div class="player"><span class="name">A. de Vivies</span><span class="score">6-4 4-6 2-6</span></div>
+          </div>
+        </div>
+        <div class="bracket-round">
+          <div class="bracket-round-title">Finale — Sorey · 8 août</div>
+          <div class="match final">
+            <div class="player winner"><span class="name">Albane de Broca</span><span class="score">6-4 3-6 6-3</span></div>
+            <div class="player"><span class="name">Violette Rey</span><span class="score">4-6 6-3 3-6</span></div>
+          </div>
+        </div>
+        <div class="bracket-round">
+          <div class="bracket-round-title">Vainqueur</div>
+          <div class="match" style="background:var(--gold);border-color:var(--gold);text-align:center;padding:24px;">
+            <div style="font-family:var(--serif);font-size:2rem;">🏆</div>
+            <div style="font-family:var(--serif);font-size:1.3rem;margin-top:8px;">Albane de Broca</div>
+            <div style="font-size:0.85rem;color:var(--ink-soft);margin-top:6px;">Simple dames 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DM panel -->
+    <div class="bracket-wrap" data-panel="dm" hidden>
+      <div class="bracket">
+        <div class="bracket-round">
+          <div class="bracket-round-title">Quarts</div>
+          <div class="match">
+            <div class="player winner"><span class="name">Delaporte / de Vallois</span><span class="score">6-0 6-0</span></div>
+            <div class="player"><span class="name">Rochette de Lempdes</span><span class="score">0-6 0-6</span></div>
+          </div>
+          <div class="match">
+            <div class="player winner"><span class="name">Descudet / Faracci</span><span class="score">6-1 6-0</span></div>
+            <div class="player"><span class="name">Bouffard / Degrond</span><span class="score">1-6 0-6</span></div>
+          </div>
+          <div class="match">
+            <div class="player winner"><span class="name">de Thoisy / de Thoisy</span><span class="score">6-3 6-1</span></div>
+            <div class="player"><span class="name">Chaperon / Aumonier</span><span class="score">3-6 1-6</span></div>
+          </div>
+          <div class="match">
+            <div class="player winner"><span class="name">Vivier / Vivier</span><span class="score">6-1 6-1</span></div>
+            <div class="player"><span class="name">Roussel / Roussel</span><span class="score">1-6 1-6</span></div>
+          </div>
+        </div>
+        <div class="bracket-round">
+          <div class="bracket-round-title">Demi-finales</div>
+          <div class="match">
+            <div class="player winner"><span class="name">Delaporte / de Vallois</span><span class="score">6-4 6-4</span></div>
+            <div class="player"><span class="name">de Thoisy / de Thoisy</span><span class="score">4-6 4-6</span></div>
+          </div>
+          <div class="match">
+            <div class="player winner"><span class="name">Vivier / Vivier</span><span class="score">6-0 6-4</span></div>
+            <div class="player"><span class="name">Descudet / Faracci</span><span class="score">0-6 4-6</span></div>
+          </div>
+        </div>
+        <div class="bracket-round">
+          <div class="bracket-round-title">Finale — Sorey · 8 août</div>
+          <div class="match final">
+            <div class="player winner"><span class="name">Delaporte / de Vallois</span><span class="score">6-4 6-2</span></div>
+            <div class="player"><span class="name">Vivier / Vivier</span><span class="score">4-6 2-6</span></div>
+          </div>
+        </div>
+        <div class="bracket-round">
+          <div class="bracket-round-title">Vainqueurs</div>
+          <div class="match" style="background:var(--gold);border-color:var(--gold);text-align:center;padding:24px;">
+            <div style="font-family:var(--serif);font-size:2rem;">🏆</div>
+            <div style="font-family:var(--serif);font-size:1.15rem;margin-top:8px;">Armelle Delaporte<br/>Matthieu de Vallois</div>
+            <div style="font-size:0.85rem;color:var(--ink-soft);margin-top:6px;">Double mixte 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DH panel -->
+    <div class="bracket-wrap" data-panel="dh" hidden>
+      <div class="bracket">
+        <div class="bracket-round">
+          <div class="bracket-round-title">Demi-finales</div>
+          <div class="match">
+            <div class="player winner"><span class="name">A. Rey / P. Rey</span><span class="score">6-2 6-3</span></div>
+            <div class="player"><span class="name">Horreard / de Vallois</span><span class="score">2-6 3-6</span></div>
+          </div>
+          <div class="match">
+            <div class="player winner"><span class="name">d'Avezac / Bouffard</span><span class="score">5-7 7-5 6-2</span></div>
+            <div class="player"><span class="name">S. Moutton / Vivier</span><span class="score">7-5 5-7 2-6</span></div>
+          </div>
+        </div>
+        <div class="bracket-round">
+          <div class="bracket-round-title">Finale — Sorey · 8 août</div>
+          <div class="match final">
+            <div class="player winner"><span class="name">Alfred Rey / Philippe Rey</span><span class="score">7-6 6-2</span></div>
+            <div class="player"><span class="name">M. d'Avezac / G. Bouffard</span><span class="score">6-7 2-6</span></div>
+          </div>
+        </div>
+        <div class="bracket-round">
+          <div class="bracket-round-title">Vainqueurs</div>
+          <div class="match" style="background:var(--gold);border-color:var(--gold);text-align:center;padding:24px;">
+            <div style="font-family:var(--serif);font-size:2rem;">🏆</div>
+            <div style="font-family:var(--serif);font-size:1.15rem;margin-top:8px;">Alfred Rey<br/>Philippe Rey</div>
+            <div style="font-size:0.85rem;color:var(--ink-soft);margin-top:6px;">Doubles messieurs 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATISTIQUES -->
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <div>
+        <p class="eyebrow">Statistiques</p>
+        <h2>Les tendances 2025.</h2>
+      </div>
+    </div>
+
+    <div class="grid grid-3">
+      <div class="programme-card reveal">
+        <div class="programme-day">Match le plus long</div>
+        <h3 class="programme-title">3h27</h3>
+        <p>Horreard / de Vallois vs Chaperon / Aumonier — 7-6 5-7 7-6. Un vrai combat sous la chaleur.</p>
+      </div>
+      <div class="programme-card reveal delay-1">
+        <div class="programme-day">Le KO</div>
+        <h3 class="programme-title">1 forfait</h3>
+        <p>Rey / Rey vs Brook / Campagne — victoire par KO. Ça arrive.</p>
+      </div>
+      <div class="programme-card reveal delay-2">
+        <div class="programme-day">Familles finalistes</div>
+        <h3 class="programme-title">7</h3>
+        <p>Rey, Moutton, de Broca, Delaporte, de Vallois, Vivier, Bachette-Peyrade. Les grands classiques.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOILE DES DOUBLES teaser -->
+<section class="section section-dark">
+  <div class="container">
+    <div class="grid grid-2" style="align-items:center;">
+      <div class="reveal">
+        <p class="eyebrow">Bientôt</p>
+        <h2>La toile des doubles.</h2>
+        <p>Une visualisation interactive du graphe d'affinités : chaque famille est un nœud, chaque partenariat un lien. Plus les familles jouent ensemble, plus le trait épaissit. Une carte de l'amitié, matérialisée par les matchs.</p>
+        <div class="mt-40"><a href="#" class="btn btn-clay">Voir la toile <span class="arrow">→</span></a></div>
+      </div>
+      <div class="reveal delay-1">
+        <!-- Petit SVG animé de démo (illustration décorative) -->
+        <svg viewBox="0 0 400 400" style="width:100%;max-width:420px;">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#d9a441" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#d9a441" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <line x1="200" y1="200" x2="80"  y2="100" stroke="#d9a441" stroke-width="2.5" opacity="0.7"/>
+          <line x1="200" y1="200" x2="320" y2="90"  stroke="#d9a441" stroke-width="1.5" opacity="0.5"/>
+          <line x1="200" y1="200" x2="340" y2="240" stroke="#d9a441" stroke-width="3.5" opacity="0.8"/>
+          <line x1="200" y1="200" x2="120" y2="310" stroke="#d9a441" stroke-width="2" opacity="0.6"/>
+          <line x1="200" y1="200" x2="260" y2="330" stroke="#d9a441" stroke-width="1.2" opacity="0.4"/>
+          <line x1="80"  y1="100" x2="320" y2="90"  stroke="#c66a3b" stroke-width="1" opacity="0.4"/>
+          <line x1="320" y1="90"  x2="340" y2="240" stroke="#c66a3b" stroke-width="1" opacity="0.4"/>
+          <line x1="120" y1="310" x2="260" y2="330" stroke="#c66a3b" stroke-width="1" opacity="0.4"/>
+
+          <circle cx="200" cy="200" r="60" fill="url(#glow)"/>
+          <circle cx="200" cy="200" r="28" fill="#c66a3b"/>
+          <text x="200" y="205" text-anchor="middle" fill="#f6efe3" font-family="Playfair Display" font-size="14">Rey</text>
+
+          <circle cx="80" cy="100" r="24" fill="#3f6b48"/>
+          <text x="80" y="105" text-anchor="middle" fill="#f6efe3" font-family="Playfair Display" font-size="11">Moutton</text>
+
+          <circle cx="320" cy="90" r="18" fill="#8f4522"/>
+          <text x="320" y="95" text-anchor="middle" fill="#f6efe3" font-family="Playfair Display" font-size="10">Fialon</text>
+
+          <circle cx="340" cy="240" r="26" fill="#3f6b48"/>
+          <text x="340" y="245" text-anchor="middle" fill="#f6efe3" font-family="Playfair Display" font-size="10">de Thoisy</text>
+
+          <circle cx="120" cy="310" r="20" fill="#d9a441"/>
+          <text x="120" y="315" text-anchor="middle" fill="#1c1a17" font-family="Playfair Display" font-size="10">Vivier</text>
+
+          <circle cx="260" cy="330" r="16" fill="#8f4522"/>
+          <text x="260" y="335" text-anchor="middle" fill="#f6efe3" font-family="Playfair Display" font-size="10">Bouffard</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-tag">Un tournoi de tennis, une histoire de famille.</p>
+        <p style="color:rgba(246,239,227,0.65);">Depuis 1967, dans les Landes, au bord de l'Adour.</p>
+      </div>
+      <div>
+        <h3 style="font-size:0.9rem;letter-spacing:0.2em;text-transform:uppercase;">Naviguer</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="histoire.html">L'histoire</a></li>
+          <li><a href="palmares.html">Palmarès</a></li>
+          <li><a href="tableaux.html">Tableaux</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:0.9rem;letter-spacing:0.2em;text-transform:uppercase;">Contact</h3>
+        <ul>
+          <li><a href="mailto:tournoideladour.tda@gmail.com">Photos & remarques</a></li>
+          <li><a href="mailto:tournoideladour@gmail.com">Contact général</a></li>
+          <li><a href="mailto:tdebroc@gmail.com">Archives historiques</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:0.9rem;letter-spacing:0.2em;text-transform:uppercase;">Suivre</h3>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Newsletter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 1967 – 2026 · Tournoi de l'Adour</div>
+      <div><a href="#">Mentions légales</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
